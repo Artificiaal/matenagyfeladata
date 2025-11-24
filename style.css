@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0c182b;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: #14253d;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.desc {
+    color: #9bb0c7;
+    font-size: 14px;
+    margin: 10px 0 20px 0;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.eth {
+    color: #00fff7;
+    font-weight: bold;
+}
+
+.days {
+    color: #9bb0c7;
+}
+
+.creator {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #2f415b;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+.creator img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+
+.creator span {
+    color: #9bb0c7;
+}
+
+.creator b {
+    color: white;
+}
+
+card:hover{
+    background-color: hsl(178, 100%, 50%);
+}
